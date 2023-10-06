@@ -1,0 +1,1 @@
+Preparation to certification Solution Architect Associate: SAA-C03
